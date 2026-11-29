@@ -1,0 +1,46 @@
+= One hundred and forty-four => 144
+= Nine thousand nine hundred and ninety-nine => 9,999
+= two thousand and nineteen => 2019
+= seven hundred and seventy-four => 774
+= one hundred and forty-four => 144
+= one hundred and forty-two => 142
+= ten thousand => 10,000
+= Ten thousand => 10,000
+= nine thousand nine hundred and ninety-nine => 9,999
+= two thousand and twenty-five => 2025
+{title} Steve Smith. @0.35
+{smudge} Smudge. @0.45
+{weird} The strangest technique in cricket, | and one of the best batters ever. @0.45
+{today} Today, | Gary is batting like Smith. @0.5
+{fidget} Fidgeting is compulsory. @0.9
+{n5} Number five. @0.25
+The fidget. @0.35
+{n5s} Before every ball, | Smith taps his pads, | adjusts his gloves, | touches his helmet, | and shuffles across. @0.45
+{n5gary} Gary fidgets too. @0.7
+{n5miss} He is still fidgeting | when the ball goes past. @1.0
+{n4} Number four. @0.25
+The leave. @0.35
+{n4s} When Smith leaves a ball, | it's a performance. | Bat high, | a little dance, | and a stare at the bowler. @0.45
+{n4gary} Gary leaves one too. @0.7
+{n4bowled} Bowled. @0.4
+{n4stare} He stares at the bowler anyway. @1.0
+{n3} Number three. @0.25
+The concentration. @0.35
+{n3s} Smith can bat for hours. | Ball after ball, | he never loses focus. @0.45
+{n3gary} Gary concentrates too. @0.7
+{n3pigeon} Then a pigeon walks past. @0.4
+{n3gone} Gone. @1.0
+{n2} Number two. @0.25
+Ten thousand. @0.35
+{n2s} Galle, | two thousand and twenty-five. | Smith is on nine thousand nine hundred and ninety-nine, | and his first ball takes him | to ten thousand Test runs. @0.45
+{n2gary} Gary is also on nine thousand nine hundred and ninety-nine. @0.7
+{n2steps} Steps today. @0.4
+{n2sit} Then he sits down. @1.0
+{n1} And number one. @0.25
+The Ashes. @0.35
+{n1s} England, | two thousand and nineteen. | One hundred and forty-four | and one hundred and forty-two in the first Test, | and seven hundred and seventy-four runs | in the series. @0.45
+{n1gary} Gary also went to England. @0.7
+{n1rain} It rained. @0.4
+{n1whole} The whole time. @1.0
+{outro} Steve Smith is unorthodox and brilliant. @0.5
+{gary2} Gary is | just unorthodox. @1.6

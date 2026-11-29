@@ -9,13 +9,12 @@ then "GARY'S TURN" and Gary fails comically, and the "TIMES GARY FAILED" counter
 About 90–100 s of narration, Kokoro `bm_george` voice, shared high-energy soundtrack.
 
 ## Up next
-1. Steve Smith: the fidgety leave, unorthodox technique, Ashes runs, catches, concentration
-2. Jimmy Anderson: swing, 700 Test wickets, the wobble-seam, longevity, accuracy
-3. Rashid Khan: googly, quick leg-spin, the snake shot, T20 dominance, fielding
-4. Ellyse Perry: all-rounder, pace bowling, run-scoring, fielding, two-sport star
-5. Kagiso Rabada: pace, the celebration, yorkers, wicket bursts, youngest records
-6. Jos Buttler: ramps and scoops, finishing, keeping, fastest hundreds, 360 hitting
-7. Babar Azam: cover drive, consistency, captaincy, elegance, quick hundreds
+1. Jimmy Anderson: swing, 700 Test wickets, the wobble-seam, longevity, accuracy
+2. Rashid Khan: googly, quick leg-spin, the snake shot, T20 dominance, fielding
+3. Ellyse Perry: all-rounder, pace bowling, run-scoring, fielding, two-sport star
+4. Kagiso Rabada: pace, the celebration, yorkers, wicket bursts, youngest records
+5. Jos Buttler: ramps and scoops, finishing, keeping, fastest hundreds, 360 hitting
+6. Babar Azam: cover drive, consistency, captaincy, elegance, quick hundreds
 
 ## Done
 - The Best Wickets in Cricket: `output/gary-wickets.mp4`
@@ -34,3 +33,4 @@ About 90–100 s of narration, Kokoro `bm_george` voice, shared high-energy soun
 - 2026-11-26 Jacques Kallis: `output/gary-kallis.mp4`
 - 2026-11-27 Glenn Maxwell: `output/gary-maxwell.mp4`
 - 2026-11-28 Rohit Sharma: `output/gary-rohit.mp4`
+- 2026-11-29 Steve Smith: `output/gary-smith.mp4`

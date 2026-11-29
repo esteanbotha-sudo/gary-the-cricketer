@@ -256,6 +256,24 @@ elif ep == 'rohit':
     a(T['n1extras'], 'riser', 'hit', 'ding', 'groan')
     a(T['outro'] + 0.2, 'pop'); a(T['gary2'], 'swish', 'boing')
     sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['outro'] - 0.3, 'outro']]
+elif ep == 'smith':
+    a(T['smudge'], 'thud', 'cheer'); a(T['today'], 'swish'); a(T['fidget'], 'boing')
+    for k in (18.29, 19.32, 20.58, 21.84): a(k, 'pop')
+    a(23.0, 'bat', 'cheer'); a(24.2, 'thud')
+    a(28.0, 'catch'); a(28.0, 'ding', 'groan')
+    a(35.15, 'catch'); a(35.62, 'swish'); a(36.75, 'whoosh')
+    a(41.3, 'stumps', 'riser', 'hit', 'ding'); a(41.4, 'cheer'); a(T['n4stare'], 'groan')
+    a(48.8, 'whoosh'); a(51.4, 'riser'); a(51.42, 'hit')
+    a(56.4, 'pop'); a(58.6, 'stumps', 'riser', 'hit', 'ding'); a(58.7, 'groan')
+    a(70.75, 'block'); a(71.6, 'riser', 'hit', 'bigcheer')
+    a(T['n2steps'], 'boing'); a(T['n2sit'] + 0.4, 'thud', 'ding', 'groan')
+    per = 7.5 / 16
+    for i in range(16):
+        if i % 3 != 2: a(87.4 + i * per + 0.5 * per, 'bat')
+    a(87.4, 'bigcheer'); a(92.46, 'riser'); a(94.2, 'hit', 'bigcheer')
+    a(T['n1rain'], 'whoosh', 'ding', 'groan')
+    a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
+    sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
 else:
     a(T['king'], 'thud', 'cheer'); a(T['studied'], 'swish'); a(T['see'] + 0.2, 'pop')
     tc, tf = T['n5vk'] + 0.15, T['n5vk'] + 1.95
