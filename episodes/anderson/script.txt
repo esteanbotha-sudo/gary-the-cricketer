@@ -1,0 +1,50 @@
+= One hundred and eighty-eight => 188
+= Seven hundred and four => 704
+= seven hundred and four => 704
+= Twenty-one => 21
+= two thousand and three => 2003
+= five for seventy-three => 5 for 73
+= Five => 5
+= seven hundred => 700
+= Seven hundred => 700
+= two thousand and twenty-four => 2024
+= one hundred and eighty-eight => 188
+= twenty-one => 21
+= forty-one => 41
+{title} Jimmy Anderson. @0.35
+{express} The Burnley Express. @0.45
+{best} England's greatest ever wicket-taker. @0.45
+{today} Today, | Gary is bowling like Jimmy. @0.5
+{warm} He has warmed up. | Briefly. @0.9
+{n5} Number five. @0.25
+The swing. @0.35
+{n5s} Jimmy could swing it both ways. | Away from the bat, | or back into the stumps. | The batter never knows which. @0.45
+{n5gary} Gary bowls his swinger. @0.7
+{n5straight} The ball does not swing. @0.4
+{n5spin} Gary does. @1.0
+{n4} Number four. @0.25
+The debut. @0.35
+{n4s} Lord's, | two thousand and three. | His first Test, | and he takes five for seventy-three. @0.45
+{n4gary} Gary also gets five on debut. @0.7
+{n4warn} Five warnings | for running on the pitch. @0.4
+{n4off} He is taken off. @1.0
+{n3} Number three. @0.25
+Accuracy. @0.35
+{n3s} Ball after ball, | Jimmy lands it on the same spot. | Over after over. | The batter can't score. @0.45
+{n3gary} Gary is accurate too. @0.7
+{n3same} Every ball hits the same spot. @0.4
+{n3car} The same car. | In the car park. @1.0
+{n2} Number two. @0.25
+Seven hundred. @0.35
+{n2s} Dharamsala, | two thousand and twenty-four. | Kuldeep Yadav, | caught behind. | The first fast bowler ever | to take seven hundred Test wickets. @0.45
+{n2gary} Gary also reaches seven hundred. @0.7
+{n2cal} Calories. @0.4
+{n2lunch} Before lunch. @1.0
+{n1} And number one. @0.25
+Twenty-one years. @0.35
+{n1s} One hundred and eighty-eight Tests. | Seven hundred and four wickets. | He bowled his last ball at Lord's, | aged forty-one. @0.45
+{n1gary} Gary tries to last that long too. @0.7
+{n1over} One over. @0.4
+{n1back} Then his back goes. @1.0
+{outro} Jimmy Anderson made the ball swing for twenty-one years. @0.5
+{gary2} Gary | made it to lunch. @1.6

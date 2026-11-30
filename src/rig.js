@@ -226,6 +226,13 @@ const LOOKS = {
     shirt: '#f7f5ee', accent: '#0b5a31', trousers: '#f7f5ee', skin: '#efc39b', hair: '#3b2a1c',
     head: 'cap', capColor: '#0b5a31', pads: false, gloves: null, shoes: '#f4f4f0', sleeve: 'long',
   },
+  anderson: { shirt:'#f7f5ee', accent:'#1b2a4a', trousers:'#f7f5ee', skin:'#f0c9a4', hair:'#2a1c12', head:'cap', capColor:'#1b2a4a', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'long' },
+  engKeeper: { shirt:'#f7f5ee', accent:'#1b2a4a', trousers:'#f7f5ee', skin:'#e9b48a', hair:'#6b4a2b', head:'cap', capColor:'#1b2a4a', pads:true, gloves:'#f1f1ea', bigGloves:true, shoes:'#f4f4f0', sleeve:'long' },
+  engSlip: { shirt:'#f7f5ee', accent:'#1b2a4a', trousers:'#f7f5ee', skin:'#efc39b', hair:'#c9a15a', head:'cap', capColor:'#1b2a4a', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'long' },
+  indiaTest: { shirt:'#f7f5ee', accent:'#16336e', trousers:'#f7f5ee', skin:'#a8714a', hair:'#120c08', head:'helmet', capColor:'#16336e', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long' },
+  zimTest: { shirt:'#f7f5ee', accent:'#c8102e', trousers:'#f7f5ee', skin:'#6b4430', hair:'#120c08', head:'helmet', capColor:'#c8102e', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long' },
+  wiTest: { shirt:'#f7f5ee', accent:'#7a1f2b', trousers:'#f7f5ee', skin:'#5e3b29', hair:'#120c08', head:'helmet', capColor:'#5c1520', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long' },
+  testBat: { shirt:'#f7f5ee', accent:'#1d7a46', trousers:'#f7f5ee', skin:'#c58c5c', hair:'#18110c', head:'helmet', capColor:'#155c34', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long' },
   umpire: {
     shirt: '#fbfbf7', accent: '#2a2f3a', trousers: '#2b2f38', skin: '#f0c9a4', hair: '#bdbdbd',
     head: 'hat', capColor: '#fbfbf7', pads: false, gloves: null, shoes: '#202020', sleeve: 'long', coat: true,
