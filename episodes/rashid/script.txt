@@ -1,0 +1,43 @@
+= forty-four => 44
+= two thousand and eighteen => 2018
+= two thousand and twenty-five => 2025
+= one hundred => 100
+= One hundred => 100
+= twenty-six => 26
+= nineteen => 19
+{title} Rashid Khan. @0.35
+{afg} Afghanistan's superstar. @0.45
+{spin} Leg-spin, | the googly, | and he can bat too. @0.45
+{today} Today, | Gary is bowling leg-spin. @0.5
+{wrist} He has already sprained his wrist. @0.9
+{n5} Number five. @0.25
+The googly. @0.35
+{n5s} It looks like a leg-break. | The batter plays for turn one way. | It spins the other way, | and hits the stumps. @0.45
+{n5gary} Gary bowls his googly. @0.7
+{n5back} It's so hard to read, | it goes backwards. @0.4
+{n5ump} Into the umpire. @1.0
+{n4} Number four. @0.25
+Speed. @0.35
+{n4s} Rashid is quick for a spinner. | Short run, | fast arm, | and the batter has no time to move. @0.45
+{n4gary} Gary bowls quickly too. @0.7
+{n4fast} So quickly, | he forgets to let go of the ball. @1.0
+{n3} Number three. @0.25
+The snake shot. @0.35
+{n3s} Rashid can bat too. | He whips his wrists, | the bat springs back like a snake, | and the ball flies for six. @0.45
+{n3gary} Gary plays the snake shot. @0.7
+{n3spring} The bat springs back. @0.4
+{n3helmet} Into his own helmet. @1.0
+{n2} Number two. @0.25
+One hundred. @0.35
+{n2s} Harare, | two thousand and eighteen. | Rashid takes his one hundredth ODI wicket | in just forty-four matches, | the fastest ever, | at nineteen years old. @0.45
+{n2gary} Gary has also reached one hundred. @0.7
+{n2overs} Overs. @0.4
+{n2none} Without a wicket. @1.0
+{n1} And number one. @0.25
+The T20 king. @0.35
+{n1s} February, | two thousand and twenty-five. | Rashid passes Dwayne Bravo | to take the most wickets | in T20 history. | At just twenty-six. @0.45
+{n1gary} Gary also sets a T20 record. @0.7
+{n1long} The longest over ever bowled. @0.4
+{n1still} It's still going. @1.0
+{outro} Rashid Khan gets through his overs in a hurry. @0.5
+{gary2} Gary | will finish his tomorrow. @1.6

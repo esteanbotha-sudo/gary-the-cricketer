@@ -296,6 +296,23 @@ elif ep == 'anderson':
     a(96.3, 'whoosh'); a(96.9, 'block'); a(T['n1over'], 'pop'); a(T['n1back'] + 0.1, 'thud', 'hit', 'ding', 'groan')
     a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
     sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
+elif ep == 'rashid':
+    a(T['afg'], 'thud', 'cheer'); a(T['today'], 'swish'); a(T['wrist'], 'boing'); a(T['wrist'] + 0.4, 'ding')
+    a(19.9, 'whoosh'); a(22.6, 'stumps', 'riser', 'hit'); a(22.7, 'cheer')
+    a(25.3, 'whoosh'); a(27.8, 'boing'); a(29.5, 'thud', 'hit', 'ding', 'groan')
+    a(35.2, 'whoosh'); a(35.55, 'catch'); a(37.35, 'whoosh'); a(37.6, 'stumps', 'riser', 'hit'); a(37.7, 'cheer')
+    a(42.0, 'whoosh'); a(42.9, 'swish'); a(44.29, 'ding', 'groan')
+    a(52.4, 'bat', 'riser'); a(52.42, 'hit'); a(53.6, 'swish'); a(55.9, 'bigcheer')
+    a(60.0, 'block'); a(60.3, 'swish'); a(62.2, 'thud', 'hit', 'ding', 'groan'); a(62.6, 'boing')
+    a(71.35, 'stumps', 'riser', 'hit'); a(71.4, 'bigcheer')
+    for k in (73.19, 75.03, 76.39): a(k, 'pop')
+    for i in range(4): a(78.9 + i * 0.9 + 0.75, 'block')
+    a(T['n2overs'], 'pop'); a(T['n2none'], 'thud', 'ding', 'groan')
+    a(86.44, 'riser'); a(86.9, 'hit', 'cheer'); a(92.65, 'stumps', 'riser', 'hit'); a(92.7, 'bigcheer'); a(93.4, 'pop')
+    for i in range(6): a(98.9 + i * 1.0 + 0.95, 'catch')
+    a(T['n1long'], 'whoosh'); a(T['n1still'], 'ding', 'groan'); a(T['n1still'] + 0.3, 'boing')
+    a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
+    sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
 else:
     a(T['king'], 'thud', 'cheer'); a(T['studied'], 'swish'); a(T['see'] + 0.2, 'pop')
     tc, tf = T['n5vk'] + 0.15, T['n5vk'] + 1.95
