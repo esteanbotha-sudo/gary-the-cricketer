@@ -1,0 +1,50 @@
+= seven for twenty-two => 7 for 22
+= Seven for twenty-two => 7 for 22
+= two thousand and nineteen => 2019
+= seventy-five => 75
+= two hundred and thirteen => 213
+= Two hundred and thirteen => 213
+= two thousand and seventeen => 2017
+= two hundred => 200
+= one thousand => 1,000
+= one hundred => 100
+= a thousand => 1,000
+= a hundred => 100
+= two thousand and eleven => 2011
+{title} Ellyse Perry. @0.35
+{allround} The greatest all-rounder of her generation. @0.45
+{both} She bats, | she bowls, | she even played football. @0.45
+{today} Today, | Gary is an all-rounder. @0.5
+{bad} Equally bad at everything. @0.9
+{n5} Number five. @0.25
+Seven for twenty-two. @0.35
+{n5s} Canterbury, | two thousand and nineteen. | Perry takes seven for twenty-two, | and England are all out for seventy-five. @0.45
+{n5gary} Gary also gets seven. @0.7
+{n5runup} Seven run-ups. @0.4
+{n5yet} He hasn't bowled yet. @1.0
+{n4} Number four. @0.25
+Two hundred and thirteen. @0.35
+{n4s} North Sydney, | two thousand and seventeen. | Her first international hundred, | and she keeps going, | to two hundred and thirteen, not out. @0.45
+{n4gary} Gary also faces two hundred. @0.7
+{n4balls} Balls. @0.4
+{n4one} He scores one run. @1.0
+{n3} Number three. @0.25
+The double. @0.35
+{n3s} In two thousand and nineteen, | Perry became the first cricketer, | man or woman, | to reach one thousand runs | and one hundred wickets | in T20 internationals. @0.45
+{n3gary} Gary also has a thousand and a hundred. @0.7
+{n3runs} A thousand runs conceded. @0.4
+{n3balls} In a hundred balls. @1.0
+{n2} Number two. @0.25
+World champion. @0.35
+{n2s} Perry has won the T20 World Cup | and the fifty-over World Cup, | again and again. @0.45
+{n2gary} Gary also has a trophy. @0.7
+{n2under} Under nines. @0.4
+{n2turn} For turning up. @1.0
+{n1} And number one. @0.25
+Two sports. @0.35
+{n1s} In two thousand and eleven, | she played at the football World Cup, | and scored against Sweden. | The first Australian | to play in both World Cups. @0.45
+{n1gary} Gary tries football too. @0.7
+{n1ball} With a cricket ball. @0.4
+{n1toe} His toe. @1.0
+{outro} Ellyse Perry is brilliant at two sports. @0.5
+{gary2} Gary | is still working on one. @1.6

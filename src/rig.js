@@ -237,6 +237,15 @@ const LOOKS = {
   rashidBat: { shirt:'#1f4fa8', accent:'#d4202c', trousers:'#1f4fa8', skin:'#c99067', hair:'#15100c', head:'helmet', capColor:'#163b80', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'short', beard:true },
   afgKeeper: { shirt:'#1f4fa8', accent:'#d4202c', trousers:'#1f4fa8', skin:'#b97a4c', hair:'#120c08', head:'cap', capColor:'#163b80', pads:true, gloves:'#f1f1ea', bigGloves:true, shoes:'#f4f4f0', sleeve:'long' },
   afgSlip: { shirt:'#1f4fa8', accent:'#d4202c', trousers:'#1f4fa8', skin:'#c58c5c', hair:'#18110c', head:'cap', capColor:'#163b80', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'short' },
+  perry: { shirt:'#f4c400', accent:'#0b5a31', trousers:'#0b5a31', skin:'#f2c8a2', hair:'#7a5232', head:'cap', capColor:'#0b5a31', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'short', ponytail:true },
+  perryBat: { shirt:'#f4c400', accent:'#0b5a31', trousers:'#0b5a31', skin:'#f2c8a2', hair:'#7a5232', head:'helmet', capColor:'#0b5a31', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'short', ponytail:true },
+  perryTest: { shirt:'#f7f5ee', accent:'#0b5a31', trousers:'#f7f5ee', skin:'#f2c8a2', hair:'#7a5232', head:'helmet', capColor:'#0b5a31', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long', ponytail:true },
+  perryFoot: { shirt:'#f4c400', accent:'#0b5a31', trousers:'#0b5a31', skin:'#f2c8a2', hair:'#7a5232', head:null, capColor:'#0b5a31', pads:false, gloves:null, shoes:'#202020', sleeve:'short', ponytail:true },
+  ausWKeeper: { shirt:'#f4c400', accent:'#0b5a31', trousers:'#0b5a31', skin:'#efc39b', hair:'#3b2a1c', head:'cap', capColor:'#0b5a31', pads:true, gloves:'#f1f1ea', bigGloves:true, shoes:'#f4f4f0', sleeve:'long', ponytail:true },
+  ausWSlip: { shirt:'#f4c400', accent:'#0b5a31', trousers:'#0b5a31', skin:'#d9a273', hair:'#2a1a10', head:'cap', capColor:'#0b5a31', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'short', ponytail:true },
+  engWBat: { shirt:'#1b3a8c', accent:'#c8102e', trousers:'#1b3a8c', skin:'#efc39b', hair:'#6b4a2b', head:'helmet', capColor:'#14306e', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'short', ponytail:true },
+  engWTest: { shirt:'#f7f5ee', accent:'#1b2a4a', trousers:'#f7f5ee', skin:'#efc39b', hair:'#c9a15a', head:'helmet', capColor:'#1b2a4a', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long', ponytail:true },
+  swedenFoot: { shirt:'#0a4fa3', accent:'#f6d200', trousers:'#0a4fa3', skin:'#f0c9a4', hair:'#d9b56a', head:null, capColor:'#0a4fa3', pads:false, gloves:null, shoes:'#202020', sleeve:'short', ponytail:true },
   umpire: {
     shirt: '#fbfbf7', accent: '#2a2f3a', trousers: '#2b2f38', skin: '#f0c9a4', hair: '#bdbdbd',
     head: 'hat', capColor: '#fbfbf7', pads: false, gloves: null, shoes: '#202020', sleeve: 'long', coat: true,
@@ -418,6 +427,9 @@ function paintHead(ctx, s, look, face) {
   ctx.translate(hc.x, hc.y);
   ctx.rotate(Math.atan2(hu.x, -hu.y));
   const R = L.headR;
+  if (look.ponytail) { // tied-back ponytail, drawn behind the skull
+    outlined(ctx, () => { ctx.moveTo(-R * 0.7, -R * 0.55); ctx.quadraticCurveTo(-R * 1.9, -R * 0.4, -R * 1.55, R * 1.25); ctx.quadraticCurveTo(-R * 1.25, R * 0.45, -R * 0.75, R * 0.05); ctx.closePath(); }, look.hair, OUT, LW * 0.8);
+  }
   // skull + jaw (merged)
   outlined(ctx, () => {
     ctx.ellipse(0, -2, R * 0.95, R, 0, 0, Math.PI * 2);
