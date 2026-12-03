@@ -1,0 +1,50 @@
+= two thousand and sixteen => 2016
+= Two thousand and sixteen => 2016
+= Aged twenty-one => Aged 21
+= thirteen => 13
+= Thirteen => 13
+= Aged twenty => Aged 20
+= take ten => take 10
+= two thousand and fifteen => 2015
+= six for sixteen => 6 for 16
+= three hundred => 300
+= Three hundred => 300
+= two thousand and twenty-four => 2024
+= two thousand and twenty-five => 2025
+{title} Kagiso Rabada. @0.35
+{fast} Fast. | Fierce. | Frighteningly accurate. @0.45
+{today} Today, | Gary is a fast bowler. @0.5
+{bad} Fast at getting tired. @0.9
+{n5} Number five. @0.25
+Six awards. @0.35
+{n5s} Two thousand and sixteen. | Aged twenty-one, | Rabada wins a record six awards | in one night. @0.45
+{n5gary} Gary also wins an award. @0.7
+{n5wide} Most wides. @0.4
+{n5drop} He drops it. @1.0
+{n4} Number four. @0.25
+Thirteen wickets. @0.35
+{n4s} Centurion, | two thousand and sixteen. | Aged twenty, | Rabada takes thirteen wickets against England. | The youngest South African | to take ten in a Test. @0.45
+{n4gary} Gary also bowls thirteen. @0.7
+{n4wides} Thirteen wides. @0.4
+{n4keep} The keeper needs a lie down. @1.0
+{n3} Number three. @0.25
+The hat-trick. @0.35
+{n3s} Dhaka, | two thousand and fifteen. | On his one-day debut, | a hat-trick, | and six for sixteen. | The best ever by a debutant. @0.45
+{n3gary} Gary also gets a hat-trick. @0.6
+{n3ump} The umpire. @0.35
+{n3keep} The keeper. @0.35
+{n3self} And himself. @1.0
+{n2} Number two. @0.25
+Three hundred. @0.35
+{n2s} In two thousand and twenty-four, | Rabada reaches three hundred Test wickets | in fewer balls | than any bowler in history. @0.45
+{n2gary} Gary is also fast to three hundred. @0.6
+{n2nb} No-balls. @0.4
+{n2lunch} Before lunch. @1.0
+{n1} And number one. @0.25
+World champions. @0.35
+{n1s} Lord's, | two thousand and twenty-five. | The World Test Championship final. | Rabada takes nine wickets, | and South Africa are world champions. @0.45
+{n1gary} Gary celebrates too. @0.6
+{n1shake} He shakes the bottle. @0.4
+{n1cork} The cork. @1.0
+{outro} Kagiso Rabada. | The fastest to three hundred. @0.5
+{gary2} Gary | is still waiting for his first. @1.6

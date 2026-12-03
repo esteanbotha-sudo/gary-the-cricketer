@@ -9,9 +9,8 @@ then "GARY'S TURN" and Gary fails comically, and the "TIMES GARY FAILED" counter
 About 90–100 s of narration, Kokoro `bm_george` voice, shared high-energy soundtrack.
 
 ## Up next
-1. Kagiso Rabada: pace, the celebration, yorkers, wicket bursts, youngest records
-2. Jos Buttler: ramps and scoops, finishing, keeping, fastest hundreds, 360 hitting
-3. Babar Azam: cover drive, consistency, captaincy, elegance, quick hundreds
+1. Jos Buttler: ramps and scoops, finishing, keeping, fastest hundreds, 360 hitting
+2. Babar Azam: cover drive, consistency, captaincy, elegance, quick hundreds
 
 ## Done
 - The Best Wickets in Cricket: `output/gary-wickets.mp4`
@@ -34,3 +33,4 @@ About 90–100 s of narration, Kokoro `bm_george` voice, shared high-energy soun
 - 2026-11-30 Jimmy Anderson: `output/gary-anderson.mp4`
 - 2026-12-01 Rashid Khan: `output/gary-rashid.mp4`
 - 2026-12-02 Ellyse Perry: `output/gary-perry.mp4`
+- 2026-12-03 Kagiso Rabada: `output/gary-rabada.mp4`
