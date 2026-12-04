@@ -1,0 +1,48 @@
+= two thousand and nineteen => 2019
+= two thousand and twenty-two => 2022
+= Two thousand and twenty-two => 2022
+= two thousand and fifteen => 2015
+= forty-six => 46
+= Forty-six => 46
+= one hundred and sixty-two => 162
+= One hundred and sixty-two => 162
+= seventy balls => 70 balls
+= four hundred and ninety-eight => 498
+= fourteen => 14
+= two metres => 2 metres
+{title} Jos Buttler. @0.35
+{any} He can hit the ball anywhere. @0.45
+{even} Even behind him. @0.45
+{today} Today, | Gary has a go. @0.5
+{bad} Behind him is where he usually looks for it. @0.9
+{n5} Number five. @0.25
+The ramp. @0.35
+{n5s} Buttler's trademark. | He drops to one knee, | and scoops the fastest bowlers | over the keeper's head. @0.45
+{n5gary} Gary tries the ramp. @0.7
+{n5down} He gets down. @0.4
+{n5bowled} He's bowled. @1.0
+{n4} Number four. @0.25
+Forty-six balls. @0.35
+{n4s} Dubai, | two thousand and fifteen. | Buttler reaches a hundred in forty-six balls. | An England record. @0.45
+{n4gary} Gary also faces forty-six balls. @0.7
+{n4dots} Forty-six dots. @0.4
+{n4row} In a row. @1.0
+{n3} Number three. @0.25
+One hundred and sixty-two. @0.35
+{n3s} Amstelveen, | two thousand and twenty-two. | One hundred and sixty-two not out, | off just seventy balls, | with fourteen sixes, | as England make a world record four hundred and ninety-eight. @0.45
+{n3gary} Gary hits a six too. @0.6
+{n3box} Through the commentary box. @1.0
+{n2} Number two. @0.25
+The run-out. @0.35
+{n2s} Lord's, | two thousand and nineteen. | The World Cup final goes to a super over. | Last ball. | Buttler gathers the throw, | breaks the stumps, | and England are world champions. @0.45
+{n2gary} Gary dives at the stumps too. @0.6
+{n2miss} He misses. @0.4
+{n2by} By two metres. @1.0
+{n1} And number one. @0.25
+Captain. @0.35
+{n1s} Melbourne, | two thousand and twenty-two. | Captain Buttler lifts the T20 World Cup, | and England hold both white-ball world titles at once. @0.45
+{n1gary} Gary is also a captain. @0.6
+{n1toss} He tosses the coin. @0.4
+{n1lost} He loses it. @1.0
+{outro} Jos Buttler can hit the ball anywhere. @0.5
+{gary2} Gary | still can't find it. @1.6
