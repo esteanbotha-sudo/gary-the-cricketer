@@ -313,6 +313,22 @@ elif ep == 'rashid':
     a(T['n1long'], 'whoosh'); a(T['n1still'], 'ding', 'groan'); a(T['n1still'] + 0.3, 'boing')
     a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
     sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
+elif ep == 'babar':
+    a(T['elegant'], 'thud', 'cheer'); a(T['today'], 'swish'); a(T['bad'], 'boing')
+    a(16.15, 'whoosh'); a(16.75, 'bat', 'riser', 'hit'); a(16.9, 'cheer'); a(15.54, 'pop'); a(16.19, 'pop'); a(18.6, 'riser', 'hit', 'bigcheer')
+    a(21.75, 'whoosh'); a(22.35, 'swish'); a(23.4, 'thud'); a(22.85, 'catch'); a(T['n5ball'], 'ding', 'groan')
+    a(32.2, 'swish'); a(33.5, 'riser', 'hit', 'bigcheer'); a(39.0, 'pop')
+    a(T['n4twelve'], 'ding'); a(T['n4team'], 'boing', 'groan')
+    for i in range(10): a(57.6 + i * 0.57 + 0.33, 'bat' if i % 3 == 2 else 'block')
+    a(64.49, 'riser', 'hit', 'bigcheer')
+    a(T['n3pads'], 'boing'); a(T['n3pads'] + 0.5, 'ding', 'groan')
+    a(76.7, 'whoosh'); a(77.25, 'bat', 'riser', 'hit'); a(77.4, 'bigcheer'); a(79.0, 'swish'); a(81.62, 'pop')
+    a(83.5, 'whoosh'); a(84.05, 'stumps', 'hit'); a(84.6, 'whoosh'); a(T['n2pav'], 'ding', 'boing')
+    for r in (96.9, 98.1, 99.3): a(r - 0.15, 'bat'); a(r + 0.3, 'cheer')
+    a(100.9, 'riser', 'hit', 'bigcheer')
+    a(104.8, 'bat'); a(105.2, 'swish'); a(106.75, 'thud', 'boing'); a(107.35, 'stumps', 'hit', 'ding', 'groan')
+    a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
+    sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
 elif ep == 'buttler':
     a(T['any'], 'thud', 'cheer'); a(4.0, 'whoosh'); a(4.55, 'bat', 'riser', 'hit'); a(4.7, 'cheer'); a(T['today'], 'swish'); a(T['bad'], 'boing')
     a(17.0, 'whoosh'); a(17.55, 'bat', 'riser', 'hit'); a(17.7, 'bigcheer'); a(19.39, 'pop')

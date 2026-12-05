@@ -1,0 +1,50 @@
+= two thousand and twenty-one => 2021
+= Two thousand and twenty-one => 2021
+= two thousand and twenty-two => 2022
+= two thousand and twenty-three => 2023
+= one thousand, two hundred and fifty-eight => 1,258
+= one hundred and ninety-six => 196
+= One hundred and ninety-six => 196
+= four hundred and twenty-five => 425
+= ten hours => 10 hours
+= five thousand => 5,000
+= Five thousand => 5,000
+= ninety-seven => 97
+= a hundred and one => 101
+= ten wickets => 10 wickets
+= twelfth => 12th
+= Twelfth => 12th
+{title} Babar Azam. @0.35
+{elegant} The most elegant batter in the world. @0.45
+{today} Today, | Gary tries to be elegant. @0.5
+{bad} It is not elegant. @0.9
+{n5} Number five. @0.25
+The cover drive. @0.35
+{n5s} Babar's signature shot. | Head still, | front foot out, | and the ball races through the covers. @0.45
+{n5gary} Gary plays the cover drive. @0.7
+{n5bat} The bat goes to cover. @0.4
+{n5ball} The ball doesn't. @1.0
+{n4} Number four. @0.25
+Number one. @0.35
+{n4s} April, | two thousand and twenty-one. | Babar becomes the number one one-day batter in the world, | ending Virat Kohli's run at the top | of one thousand, two hundred and fifty-eight days. @0.45
+{n4gary} Gary is ranked too. @0.7
+{n4twelve} Twelfth. @0.4
+{n4team} In a team of eleven. @1.0
+{n3} Number three. @0.25
+One hundred and ninety-six. @0.35
+{n3s} Karachi, | two thousand and twenty-two. | Pakistan need a miracle to save the Test. | Babar bats for over ten hours, | four hundred and twenty-five balls, | and scores one hundred and ninety-six. | The Test is saved. @0.45
+{n3gary} Gary also takes ten hours. @0.6
+{n3pads} Putting his pads on. @1.0
+{n2} Number two. @0.25
+Five thousand. @0.35
+{n2s} In two thousand and twenty-three, | Babar reaches five thousand one-day runs | in just ninety-seven innings. | The fastest ever. @0.45
+{n2gary} Gary is also the fastest. @0.6
+{n2pav} Back to the pavilion. @1.0
+{n1} And number one. @0.25
+Ten wickets. @0.35
+{n1s} Dubai, | two thousand and twenty-one. | Pakistan had never beaten India at a World Cup. | Babar and Rizwan chase it down together, | and Pakistan win by ten wickets. @0.45
+{n1gary} Gary has a partner too. @0.6
+{n1run} They both run. @0.4
+{n1same} To the same end. @1.0
+{outro} Babar Azam. | Elegance itself. @0.5
+{gary2} Gary | is elegantly out. @1.6

@@ -263,6 +263,12 @@ const LOOKS = {
   pakField: { shirt:'#0b6b3a', accent:'#9be15d', trousers:'#0b6b3a', skin:'#c99067', hair:'#15100c', head:'cap', capColor:'#0a4d2a', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'short', beard:true },
   nedField: { shirt:'#f36c21', accent:'#1b3a8c', trousers:'#f36c21', skin:'#f0c9a4', hair:'#c9a15a', head:'cap', capColor:'#c9501a', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'short' },
   nzBat: { shirt:'#1a1a1a', accent:'#9fd8c9', trousers:'#1a1a1a', skin:'#efc39b', hair:'#6b4a2b', head:'helmet', capColor:'#111111', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'short' },
+  babar: { shirt:'#0b6b3a', accent:'#9be15d', trousers:'#0b6b3a', skin:'#c99067', hair:'#15100c', head:'helmet', capColor:'#0a4d2a', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'short', beard:true },
+  babarCap: { shirt:'#0b6b3a', accent:'#9be15d', trousers:'#0b6b3a', skin:'#c99067', hair:'#15100c', head:'cap', capColor:'#0a4d2a', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'short', beard:true },
+  babarTest: { shirt:'#f7f5ee', accent:'#0b6b3a', trousers:'#f7f5ee', skin:'#c99067', hair:'#15100c', head:'helmet', capColor:'#0a4d2a', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long', beard:true },
+  rizwan: { shirt:'#0b6b3a', accent:'#9be15d', trousers:'#0b6b3a', skin:'#b97a4c', hair:'#120c08', head:'helmet', capColor:'#0a4d2a', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'short', beard:true },
+  indiaKeeper: { shirt:'#2a7de1', accent:'#ff8a1f', trousers:'#1b3f8f', skin:'#b97a4c', hair:'#120c08', head:'cap', capColor:'#16336e', pads:true, gloves:'#f1f1ea', bigGloves:true, shoes:'#f4f4f0', sleeve:'long' },
+  garyMateBat: { shirt:'#1f3a6e', accent:'#f2c230', trousers:'#f4f4f0', skin:'#d9a273', hair:'#2a1a10', head:'helmet', capColor:'#1b3160', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long' },
   umpire: {
     shirt: '#fbfbf7', accent: '#2a2f3a', trousers: '#2b2f38', skin: '#f0c9a4', hair: '#bdbdbd',
     head: 'hat', capColor: '#fbfbf7', pads: false, gloves: null, shoes: '#202020', sleeve: 'long', coat: true,
