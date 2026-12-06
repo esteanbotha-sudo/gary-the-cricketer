@@ -1,0 +1,49 @@
+= two thousand and twenty-one => 2021
+= Two thousand and twenty-one => 2021
+= two thousand and twenty-three => 2023
+= two thousand and twenty-four => 2024
+= two thousand and twenty-five => 2025
+= five for eight => 5 for 8
+= Five for eight => 5 for 8
+= nought for forty => 0 for 40
+= two hundred and eighteen => 218
+= Two hundred and eighteen => 218
+= hundredth => 100th
+= twelve thousand, four hundred and seventy-two => 12,472
+= Twelve thousand => 12,000
+= He's number one => He's No. 1
+= Nought for forty => 0 for 40
+{title} Joe Root. @0.35
+{runs} England's greatest run-scorer. @0.45
+{today} Today, | Gary tries to score runs. @0.5
+{bad} Any runs. @0.9
+{n5} Number five. @0.25
+The reverse scoop. @0.35
+{n5s} Edgbaston, | two thousand and twenty-three. | First over after tea, | Root scoops Scott Boland over the keeper for six. | The first six of the series. @0.45
+{n5gary} Gary tries the reverse scoop. @0.7
+{n5turn} He turns. @0.4
+{n5ball} The ball doesn't. @0.8
+{n4} Number four. @0.25
+Five for eight. @0.35
+{n4s} Ahmedabad, | two thousand and twenty-one. | Root, the part-time spinner, | takes five wickets | for eight runs. | The cheapest five-for by a spinner in Test history. @0.45
+{n4gary} Gary bowls spin too. @0.6
+{n4figs} His figures. @0.4
+{n4forty} Nought for forty. | In one over. @0.8
+{n3} Number three. @0.25
+Two hundred and eighteen. @0.35
+{n3s} Chennai, | two thousand and twenty-one. | Root's hundredth Test. | He scores two hundred and eighteen. | The first double hundred | in a hundredth Test. @0.45
+{n3gary} Gary plays his hundredth match. @0.6
+{n3duck} He scores nought. | For the hundredth time. @0.8
+{n2} Number two. @0.25
+Twelve thousand. @0.35
+{n2s} Multan, | two thousand and twenty-four. | Root passes Alastair Cook's twelve thousand, four hundred and seventy-two runs. | England's leading Test run-scorer. @0.45
+{n2gary} Gary breaks something too. @0.6
+{n2board} The scoreboard. @0.8
+{n1} And number one. @0.25
+Second. @0.35
+{n1s} Old Trafford, | two thousand and twenty-five. | In a single day, | Root passes Dravid, | Kallis, | and Ponting. | Only Sachin Tendulkar has more Test runs. @0.45
+{n1gary} Gary is on an all-time list too. @0.6
+{n1ducks} Most ducks. @0.4
+{n1top} He's number one. @0.8
+{outro} Joe Root. | Still scoring. @0.5
+{gary2} Gary | is still on nought. @1.6

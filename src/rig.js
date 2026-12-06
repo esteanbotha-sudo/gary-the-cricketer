@@ -269,6 +269,13 @@ const LOOKS = {
   rizwan: { shirt:'#0b6b3a', accent:'#9be15d', trousers:'#0b6b3a', skin:'#b97a4c', hair:'#120c08', head:'helmet', capColor:'#0a4d2a', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'short', beard:true },
   indiaKeeper: { shirt:'#2a7de1', accent:'#ff8a1f', trousers:'#1b3f8f', skin:'#b97a4c', hair:'#120c08', head:'cap', capColor:'#16336e', pads:true, gloves:'#f1f1ea', bigGloves:true, shoes:'#f4f4f0', sleeve:'long' },
   garyMateBat: { shirt:'#1f3a6e', accent:'#f2c230', trousers:'#f4f4f0', skin:'#d9a273', hair:'#2a1a10', head:'helmet', capColor:'#1b3160', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long' },
+  root: { shirt:'#f7f5ee', accent:'#1b2a4a', trousers:'#f7f5ee', skin:'#f0c4a0', hair:'#7a5233', head:'helmet', capColor:'#1b2a4a', pads:true, gloves:'#f4f4f0', shoes:'#f4f4f0', sleeve:'long' },
+  rootCap: { shirt:'#f7f5ee', accent:'#1b2a4a', trousers:'#f7f5ee', skin:'#f0c4a0', hair:'#7a5233', head:'cap', capColor:'#1b2a4a', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'long' },
+  boland: { shirt:'#f7f5ee', accent:'#1d4a2b', trousers:'#f7f5ee', skin:'#9c6a48', hair:'#1a120c', head:'cap', capColor:'#1d4a2b', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'long', beard:true },
+  indiaTestField: { shirt:'#f7f5ee', accent:'#16336e', trousers:'#f7f5ee', skin:'#a8714a', hair:'#120c08', head:'cap', capColor:'#16336e', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'long' },
+  indiaTestKeeper: { shirt:'#f7f5ee', accent:'#16336e', trousers:'#f7f5ee', skin:'#b77d55', hair:'#120c08', head:'cap', capColor:'#16336e', pads:true, gloves:'#f1f1ea', bigGloves:true, shoes:'#f4f4f0', sleeve:'long' },
+  pakTest: { shirt:'#f7f5ee', accent:'#0b6b3a', trousers:'#f7f5ee', skin:'#c99067', hair:'#15100c', head:'cap', capColor:'#0a4d2a', pads:false, gloves:null, shoes:'#f4f4f0', sleeve:'long', beard:true },
+  pakTestKeeper: { shirt:'#f7f5ee', accent:'#0b6b3a', trousers:'#f7f5ee', skin:'#b98058', hair:'#15100c', head:'cap', capColor:'#0a4d2a', pads:true, gloves:'#f1f1ea', bigGloves:true, shoes:'#f4f4f0', sleeve:'long' },
   umpire: {
     shirt: '#fbfbf7', accent: '#2a2f3a', trousers: '#2b2f38', skin: '#f0c9a4', hair: '#bdbdbd',
     head: 'hat', capColor: '#fbfbf7', pads: false, gloves: null, shoes: '#202020', sleeve: 'long', coat: true,

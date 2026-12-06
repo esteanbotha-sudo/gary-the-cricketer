@@ -63,7 +63,7 @@ for text, pause in lines:
     cur = t
     for c, wl, nm in zip(clean, wts, names):
         if nm: markers[nm] = round(cur, 3)
-        disp = show(c).rstrip(',.').replace(',', '').replace('...', '')
+        disp = re.sub(r'(?<!\d),|,(?!\d)', '', show(c).rstrip(',.')).replace('...', '')
         dw = disp.split()
         sw = c.split()
         # word start times (spoken words); map onto display words proportionally

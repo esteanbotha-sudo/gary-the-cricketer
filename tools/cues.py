@@ -313,6 +313,25 @@ elif ep == 'rashid':
     a(T['n1long'], 'whoosh'); a(T['n1still'], 'ding', 'groan'); a(T['n1still'] + 0.3, 'boing')
     a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
     sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
+elif ep == 'root':
+    a(T['runs'], 'thud', 'cheer'); a(T['today'], 'swish'); a(T['bad'], 'boing')
+    a(14.82, 'pop'); a(16.2, 'whoosh'); a(16.75, 'bat', 'riser', 'hit'); a(17.05, 'bigcheer'); a(19.32, 'pop')
+    a(23.9, 'whoosh'); a(23.95, 'swish'); a(24.45, 'stumps', 'hit'); a(T['n5turn'], 'boing'); a(T['n5ball'], 'ding', 'groan')
+    a(33.05, 'pop'); a(33.7, 'whoosh'); a(34.4, 'stumps', 'hit', 'cheer')
+    for k in range(1, 5): a(34.79 + k * 0.22, 'pop')
+    a(36.83, 'riser', 'hit', 'bigcheer'); a(37.5, 'pop')
+    for i in range(7): a(41.0 + i * 0.47 + 0.72 * 0.47, 'bat')
+    a(42.2, 'pop'); a(T['n4forty'], 'ding', 'groan'); a(45.31, 'boing')
+    a(53.21, 'pop')
+    for i in range(6): a(53.6 + i * 0.47 + 0.5 * 0.47, 'bat' if i % 2 == 0 else 'block')
+    a(56.6, 'riser', 'hit', 'bigcheer'); a(58.03, 'pop')
+    a(60.31, 'pop'); a(61.4, 'whoosh'); a(61.95, 'stumps', 'hit'); a(63.84, 'ding', 'groan')
+    a(70.1, 'whoosh'); a(70.65, 'bat', 'cheer'); a(72.0, 'swish'); a(75.6, 'riser', 'hit', 'bigcheer'); a(76.23, 'pop')
+    a(79.5, 'whoosh'); a(80.05, 'bat'); a(80.75, 'thud', 'hit', 'stumps'); a(T['n2board'], 'ding', 'groan')
+    a(87.9, 'swish'); a(90.12, 'pop'); a(90.71, 'pop'); a(91.53, 'riser', 'hit', 'bigcheer'); a(92.13, 'pop')
+    a(97.1, 'pop'); a(98.34, 'pop'); a(T['n1top'], 'ding', 'boing', 'groan')
+    a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
+    sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
 elif ep == 'babar':
     a(T['elegant'], 'thud', 'cheer'); a(T['today'], 'swish'); a(T['bad'], 'boing')
     a(16.15, 'whoosh'); a(16.75, 'bat', 'riser', 'hit'); a(16.9, 'cheer'); a(15.54, 'pop'); a(16.19, 'pop'); a(18.6, 'riser', 'hit', 'bigcheer')
