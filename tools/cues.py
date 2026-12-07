@@ -313,6 +313,28 @@ elif ep == 'rashid':
     a(T['n1long'], 'whoosh'); a(T['n1still'], 'ding', 'groan'); a(T['n1still'] + 0.3, 'boing')
     a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
     sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
+elif ep == 'cummins':
+    a(T['all'], 'thud', 'cheer'); a(2.83, 'pop'); a(3.44, 'pop'); a(T['today'], 'swish'); a(T['bad'], 'boing')
+    a(15.31, 'pop'); a(16.0, 'whoosh'); a(16.55, 'stumps', 'hit', 'cheer'); a(17.83, 'pop')
+    a(20.35, 'whoosh'); a(20.9, 'bat', 'riser', 'hit'); a(21.3, 'bigcheer')
+    a(22.6, 'whoosh'); a(23.15, 'block'); a(24.1, 'swish', 'whoosh'); a(24.5, 'pop'); a(T['n5other'], 'ding', 'groan')
+    a(32.46, 'pop'); a(34.0, 'whoosh'); a(34.55, 'stumps', 'hit', 'cheer')
+    for k in range(1, 5): a(34.4 + k * 0.2, 'pop')
+    a(36.4, 'riser', 'hit', 'bigcheer')
+    a(42.4, 'ding', 'whoosh'); a(T['n4coin'], 'boing', 'groan')
+    a(51.34, 'pop'); a(54.05, 'whoosh'); a(54.6, 'bat', 'riser', 'hit'); a(55.2, 'bigcheer'); a(55.71, 'pop')
+    a(59.3, 'pop')
+    for i in range(12): a(60.0 + i * 0.2 + 0.12, 'block')
+    a(T['n3times'], 'ding'); a(62.4, 'groan', 'boing')
+    for i in range(4): a(69.4 + i * 0.55 + 0.27, 'bat'); a(69.4 + i * 0.55 + 0.4, 'cheer')
+    for i in range(6): a(72.3 + i * 0.37 + 0.22, 'block')
+    a(75.37, 'riser', 'hit', 'bigcheer')
+    for i in range(11): a(78.9 + i * 0.33, 'swish'); a(78.9 + i * 0.33 + 0.2, 'thud' if i in (2, 5, 8) else 'block')
+    a(T['n2machine'], 'pop'); a(82.45, 'stumps', 'hit'); a(T['n2wins'], 'ding', 'groan')
+    a(89.29, 'pop'); a(91.1, 'whoosh'); a(91.68, 'stumps', 'hit'); a(93.26, 'swish'); a(94.63, 'riser', 'hit', 'bigcheer')
+    a(T['n1walk'] + 0.3, 'ding', 'groan'); a(T['n1walk'] + 0.8, 'boing')
+    a(T['outro'] + 0.2, 'pop'); a(T['gary2'] + 0.5, 'pop', 'boing')
+    sections = [[0, 'intro'], [T['n5'] - 0.5, 'full'], [T['n1gary'] - 0.3, 'lite'], [T['outro'] - 0.3, 'outro']]
 elif ep == 'root':
     a(T['runs'], 'thud', 'cheer'); a(T['today'], 'swish'); a(T['bad'], 'boing')
     a(14.82, 'pop'); a(16.2, 'whoosh'); a(16.75, 'bat', 'riser', 'hit'); a(17.05, 'bigcheer'); a(19.32, 'pop')

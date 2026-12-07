@@ -9,10 +9,9 @@ then "GARY'S TURN" and Gary fails comically, and the "TIMES GARY FAILED" counter
 About 90–100 s of narration, Kokoro `bm_george` voice, shared high-energy soundtrack.
 
 ## Up next
-1. Pat Cummins: pace, captaincy, the 2023 World Cup final, Ashes moments, batting heroics
-2. Kane Williamson: calm, the 2019 World Cup, WTC win, Test hundreds, sportsmanship
-3. Smriti Mandhana: cover drives, fast hundreds, records, World Cup moments, consistency
-4. Mitchell Starc: left-arm yorkers, World Cup wickets, pink-ball spells, fastest balls, records
+1. Kane Williamson: calm, the 2019 World Cup, WTC win, Test hundreds, sportsmanship
+2. Smriti Mandhana: cover drives, fast hundreds, records, World Cup moments, consistency
+3. Mitchell Starc: left-arm yorkers, World Cup wickets, pink-ball spells, fastest balls, records
 
 ## Done
 - The Best Wickets in Cricket: `output/gary-wickets.mp4`
@@ -39,3 +38,4 @@ About 90–100 s of narration, Kokoro `bm_george` voice, shared high-energy soun
 - 2026-12-04 Jos Buttler: `output/gary-buttler.mp4`
 - 2026-12-05 Babar Azam: `output/gary-babar.mp4`
 - 2026-12-06 Joe Root: `output/gary-root.mp4`
+- 2026-12-07 Pat Cummins: `output/gary-cummins.mp4`

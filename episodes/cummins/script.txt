@@ -1,0 +1,50 @@
+= two thousand and eleven => 2011
+= two thousand and twenty-one => 2021
+= two thousand and twenty-three => 2023
+= Two thousand and twenty-three => 2023
+= six for seventy-nine => 6 for 79
+= eighteen years old => 18 years old
+= forty-four not out => 44 not out
+= Forty-four not out => 44 not out
+= Forty-four times => 44 times
+= two hundred and eighty-one => 281
+= one hundred and forty-seven => 147
+= Five for thirty-eight => 5 for 38
+= twelve off sixty-eight balls => 12 off 68 balls
+= Twelve off sixty-eight => 12 off 68
+= sixty-eight balls => 68 balls
+= two hundred and one => 201
+= two hundred and two => 202
+{title} Pat Cummins. @0.35
+{all} Fast bowler. | Captain. | Finisher. @0.45
+{today} Today, | Gary tries to be all three. @0.5
+{bad} He manages none. @0.9
+{n5} Number five. @0.25
+The debut. @0.35
+{n5s} Johannesburg, | two thousand and eleven. | Cummins is eighteen years old. | On debut, | he takes six for seventy-nine, | then hits the winning runs. @0.45
+{n5gary} Gary hits the winning runs too. @0.6
+{n5other} For the other team. @0.8
+{n4} Number four. @0.25
+Five for thirty-eight. @0.35
+{n4s} The Gabba, | two thousand and twenty-one. | His first Test as captain. | Cummins takes five wickets, | and England are all out for one hundred and forty-seven. @0.45
+{n4gary} Gary's first job as captain. | The toss. @0.6
+{n4coin} He loses the coin. @0.8
+{n3} Number three. @0.25
+Forty-four not out. @0.35
+{n3s} Edgbaston, | two thousand and twenty-three. | Australia chase two hundred and eighty-one. | The captain finishes it, | forty-four not out. @0.45
+{n3gary} Gary needs one run to win. @0.6
+{n3block} He blocks. @0.4
+{n3times} Forty-four times. @0.8
+{n2} Number two. @0.25
+Twelve off sixty-eight. @0.35
+{n2s} Mumbai, | two thousand and twenty-three. | Glenn Maxwell smashes two hundred and one. | Cummins makes twelve off sixty-eight balls. | Together they add two hundred and two. @0.45
+{n2gary} Gary faces sixty-eight balls too. @0.5
+{n2machine} From a bowling machine. @0.4
+{n2wins} It wins. @0.8
+{n1} And number one. @0.25
+The silence. @0.35
+{n1s} Ahmedabad, | the World Cup final. | Cummins wants to silence the crowd. | He bowls Virat Kohli. | The stadium goes quiet, | and Australia win the World Cup. @0.45
+{n1gary} Gary silences a crowd too. @0.5
+{n1walk} Just by walking out to bat. @0.8
+{outro} Pat Cummins. | Bowler, captain, finisher. @0.5
+{gary2} Gary | is still looking for the coin. @1.6
